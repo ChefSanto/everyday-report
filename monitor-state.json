@@ -1,18 +1,18 @@
 {
   "https://pandasail.com/": {
-    "date": "2026-12-10",
-    "sha256": "afe3b519fd30e3ec85dce4fe60c8594d80398bd805c73ba443791b5fe1a88fe1"
+    "date": "2026-12-11",
+    "sha256": "b7a200d33d51bde316be430b40129383bcca88dc36f51f5f5f12cd543806a4f2"
   },
   "https://pandasail.com/about": {
-    "date": "2026-12-10",
-    "sha256": "c4a027bbe44ed1f211efb9a9139fc50d270276f47508e407f671ddb549a3dc27"
+    "date": "2026-12-11",
+    "sha256": "727f9f50486745f12153681ca7ee292ead644b7d252a9c3f3711de21fda3eb0f"
   },
   "https://pandasail.com/contact": {
-    "date": "2026-12-10",
-    "sha256": "7fb988cb70baf51c97d2544866e79c94ab7fdd6a2274664b4607cba84f80cc5a"
+    "date": "2026-12-11",
+    "sha256": "898748b71d0bbeb09ca8510d83aee483e854b866fafb1863137ab0c11ffc55bc"
   },
   "https://pandasail.com/services": {
-    "date": "2026-12-10",
-    "sha256": "8cbc3585b34f826404d78a475463cd0c0842cb2eea97a6641089567faf9fe14c"
+    "date": "2026-12-11",
+    "sha256": "4bcf00f0e3b216cf7cf0fc072f1bdee5ef55d70d7b97916eae7afbdd9307bc61"
   }
 }
